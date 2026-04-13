@@ -1,0 +1,253 @@
+.annonce-detail-main {
+    max-width: 1100px;
+    margin: 40px auto 60px auto;
+    padding: 0 20px;
+}
+
+.annonce-detail-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0,0,0,.08);
+    overflow: hidden;
+    border: 1.5px solid #f3f4f6;
+}
+
+/* ── Image ── */
+.annonce-detail-img-wrapper {
+    position: relative;
+    overflow: hidden;
+    background: #f3f4f6;
+}
+
+.annonce-detail-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    min-height: 400px;
+    max-height: 520px;
+    object-fit: cover;
+    display: block;
+    transition: transform .4s;
+}
+
+.annonce-detail-img-wrapper:hover img {
+    transform: scale(1.03);
+}
+
+.annonce-detail-no-img {
+    width: 100%;
+    min-height: 400px;
+    background: #f3f4f6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #9ca3af;
+    font-size: .9rem;
+    gap: 12px;
+}
+
+/* ── Infos ── */
+.annonce-detail-infos {
+    padding: 36px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    overflow-y: auto;
+}
+
+/* ── Catégorie ── */
+.annonce-detail-categorie {
+    display: inline-block;
+    font-size: .72rem;
+    color: #f56b2a;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .6px;
+    background: #fff3ee;
+    padding: 4px 10px;
+    border-radius: 20px;
+    border: 1px solid #fdd5c0;
+    width: fit-content;
+}
+
+/* ── Titre ── */
+.annonce-detail-infos h1 {
+    font-size: 1.5rem;
+    color: #1f2937;
+    line-height: 1.3;
+    font-weight: 700;
+}
+
+/* ── Prix ── */
+.annonce-detail-prix {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #f56b2a;
+    letter-spacing: -.5px;
+}
+
+/* ── Meta ── */
+.annonce-detail-meta {
+    background: #f9fafb;
+    border-radius: 10px;
+    padding: 16px;
+    font-size: .88rem;
+    color: #6b7280;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    border: 1.5px solid #f3f4f6;
+}
+
+.annonce-detail-meta p {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.annonce-detail-meta strong {
+    color: #374151;
+    font-weight: 600;
+}
+
+/* ── Description ── */
+.annonce-detail-description {
+    background: #fafafa;
+    border-radius: 10px;
+    padding: 16px;
+    border: 1.5px solid #f3f4f6;
+}
+
+.annonce-detail-description h2 {
+    font-size: .88rem;
+    font-weight: 700;
+    color: #374151;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+    margin-bottom: 10px;
+}
+
+.annonce-detail-description p {
+    font-size: .92rem;
+    color: #4b5563;
+    line-height: 1.8;
+}
+
+/* ── Favori ── */
+.favori-btn-detail {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #fff;
+    border: 1.5px solid #e5e7eb;
+    color: #6b7280;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: .9rem;
+    font-weight: 600;
+    transition: all .2s;
+    font-family: inherit;
+    width: fit-content;
+}
+
+.favori-btn-detail:hover {
+    border-color: #f56b2a;
+    color: #f56b2a;
+    background: #fff3ee;
+}
+
+.favori-btn-detail.favori-btn--active {
+    background: #fff3ee;
+    border-color: #f56b2a;
+    color: #f56b2a;
+}
+
+/* ── Actions propriétaire ── */
+.annonce-detail-owner-actions {
+    display: flex;
+    gap: 10px;
+    padding-top: 16px;
+    border-top: 1.5px solid #f3f4f6;
+}
+
+.annonce-detail-owner-actions form { margin: 0; }
+
+/* ── Contact ── */
+.annonce-detail-contact {
+    background: #f9fafb;
+    border-radius: 10px;
+    padding: 20px;
+    border: 1.5px solid #f3f4f6;
+}
+
+.annonce-detail-contact h2 {
+    font-size: .88rem;
+    font-weight: 700;
+    color: #374151;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+    margin-bottom: 12px;
+}
+
+.annonce-detail-contact textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1.5px solid #e5e7eb;
+    border-radius: 8px;
+    font-size: .9rem;
+    font-family: inherit;
+    resize: vertical;
+    margin-bottom: 12px;
+    transition: border-color .2s, box-shadow .2s;
+    outline: none;
+    background: #fff;
+    min-height: 100px;
+}
+
+.annonce-detail-contact textarea:focus {
+    border-color: #f56b2a;
+    box-shadow: 0 0 0 3px rgba(245, 107, 42, .1);
+}
+
+.annonce-detail-login-hint {
+    font-size: .9rem;
+    color: #9ca3af;
+    background: #f9fafb;
+    padding: 16px;
+    border-radius: 10px;
+    border: 1.5px solid #f3f4f6;
+    text-align: center;
+}
+
+.annonce-detail-login-hint a {
+    color: #f56b2a;
+    font-weight: 600;
+}
+
+.annonce-detail-login-hint a:hover {
+    text-decoration: underline;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+    .annonce-detail-container {
+        grid-template-columns: 1fr;
+    }
+
+    .annonce-detail-img-wrapper img {
+        min-height: 260px;
+        max-height: 300px;
+    }
+
+    .annonce-detail-infos {
+        padding: 20px;
+    }
+
+    .annonce-detail-prix {
+        font-size: 1.6rem;
+    }
+}

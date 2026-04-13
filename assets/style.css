@@ -1,0 +1,181 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    background: #f5f5f5;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* ── Messages flash ── */
+.message {
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: .9rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.message--success {
+    background: #ecfdf5;
+    border: 1px solid #6ee7b7;
+    color: #065f46;
+}
+
+.message--error {
+    background: #fff1f2;
+    border: 1px solid #fda4af;
+    color: #9f1239;
+}
+
+/* ── Boutons ── */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: .9rem;
+    font-weight: 600;
+    transition: background .2s, transform .15s, box-shadow .2s;
+    text-align: center;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+}
+
+.btn--primary {
+    background: #f56b2a;
+    color: #fff;
+    box-shadow: 0 2px 8px rgba(245, 107, 42, .3);
+}
+
+.btn--primary:hover {
+    background: #e05e20;
+    box-shadow: 0 4px 12px rgba(245, 107, 42, .4);
+}
+
+.btn--secondary {
+    background: #fff;
+    color: #f56b2a;
+    border: 1.5px solid #f56b2a;
+}
+
+.btn--secondary:hover {
+    background: #fff3ee;
+}
+
+.btn--danger {
+    background: #ef4444;
+    color: #fff;
+    box-shadow: 0 2px 8px rgba(239, 68, 68, .25);
+}
+
+.btn--danger:hover {
+    background: #dc2626;
+    box-shadow: 0 4px 12px rgba(239, 68, 68, .35);
+}
+
+/* ── Champ mot de passe ── */
+.input-password-wrapper {
+    position: relative;
+    margin-bottom: 18px;
+}
+
+.input-password-wrapper input {
+    width: 100%;
+    padding: 10px 44px 10px 12px;
+    border: 1.5px solid #e5e7eb;
+    border-radius: 8px;
+    font-size: .95rem;
+    transition: border-color .2s, box-shadow .2s;
+    margin-bottom: 0;
+    background: #fff;
+}
+
+.input-password-wrapper input:focus {
+    outline: none;
+    border-color: #f56b2a;
+    box-shadow: 0 0 0 3px rgba(245, 107, 42, .1);
+}
+
+.toggle-password {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    color: #9ca3af;
+    padding: 4px;
+    line-height: 1;
+    transition: color .2s;
+}
+
+.toggle-password:hover { color: #374151; }
+
+.eye-icon {
+    width: 18px;
+    height: 18px;
+    display: block;
+    transition: color .2s;
+}
+
+.toggle-password:hover .eye-icon { color: #374151; }
+
+.input-hint {
+    font-size: .78rem;
+    color: #9ca3af;
+    margin-top: 4px;
+    margin-bottom: 18px;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #d1d5db;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #f56b2a;
+}
+
+/* ── Sélection de texte ── */
+::selection {
+    background: rgba(245, 107, 42, .2);
+    color: #333;
+}

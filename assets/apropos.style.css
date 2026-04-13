@@ -1,0 +1,197 @@
+.apropos-main {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 20px 60px;
+}
+
+/* ── Hero ── */
+.apropos-hero {
+    background: linear-gradient(135deg, #f56b2a 0%, #e05e20 100%);
+    border-radius: 16px;
+    padding: 60px 40px;
+    text-align: center;
+    margin: 30px 0 40px;
+    box-shadow: 0 4px 20px rgba(245, 107, 42, .3);
+}
+
+.apropos-hero h1 {
+    font-size: 2rem;
+    color: #fff;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.apropos-hero p {
+    color: rgba(255,255,255,.85);
+    font-size: 1rem;
+}
+
+/* ── Container ── */
+.apropos-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* ── Section ── */
+.apropos-section {
+    background: #fff;
+    border-radius: 16px;
+    border: 1.5px solid #f3f4f6;
+    padding: 28px;
+    box-shadow: 0 2px 10px rgba(0,0,0,.05);
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.apropos-section__icon {
+    font-size: 2rem;
+    flex-shrink: 0;
+    width: 56px;
+    height: 56px;
+    background: #fff3ee;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.apropos-section h2 {
+    font-size: 1.1rem;
+    color: #1f2937;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.apropos-section > div > p {
+    font-size: .92rem;
+    color: #6b7280;
+    line-height: 1.7;
+}
+
+/* ── Skills ── */
+.apropos-skills {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.apropos-skill {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    padding: 14px;
+    background: #f9fafb;
+    border-radius: 10px;
+    border: 1.5px solid #f3f4f6;
+}
+
+.apropos-skill__icon {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.apropos-skill__icon svg {
+    width: 22px;
+    height: 22px;
+}
+
+.apropos-section__icon svg {
+    width: 26px;
+    height: 26px;
+}
+
+.apropos-skill strong {
+    display: block;
+    font-size: .92rem;
+    color: #1f2937;
+    margin-bottom: 3px;
+}
+
+.apropos-skill p {
+    font-size: .85rem;
+    color: #6b7280;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* ── Stack ── */
+.apropos-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.apropos-tag {
+    background: #fff3ee;
+    color: #f56b2a;
+    border: 1.5px solid #fdd5c0;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: .82rem;
+    font-weight: 600;
+}
+
+/* ── Team ── */
+.apropos-team {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.apropos-member {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #f9fafb;
+    border-radius: 10px;
+    padding: 12px 16px;
+    border: 1.5px solid #f3f4f6;
+    min-width: 180px;
+}
+
+.apropos-member--lead {
+    border-color: #fdd5c0;
+    background: #fff3ee;
+}
+
+.apropos-member__avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #f56b2a;
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.apropos-member strong {
+    display: block;
+    font-size: .92rem;
+    color: #1f2937;
+}
+
+.apropos-member span {
+    font-size: .78rem;
+    color: #9ca3af;
+}
+
+/* ── Responsive ── */
+@media (max-width: 600px) {
+    .apropos-hero { padding: 40px 20px; }
+    .apropos-hero h1 { font-size: 1.5rem; }
+    .apropos-section { flex-direction: column; }
+    .apropos-section__icon { width: 44px; height: 44px; font-size: 1.5rem; }
+}

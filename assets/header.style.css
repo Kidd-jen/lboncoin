@@ -1,0 +1,150 @@
+/* ── Navbar ── */
+.navbar {
+    background: #f56b2a;
+    padding: 0 48px;
+    display: flex;
+    align-items: center;
+    height: 64px;
+    gap: 8px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 12px rgba(245, 107, 42, .35);
+}
+
+/* ── Logo ── */
+.navbar__logo {
+    color: #fff;
+    font-size: 1.4rem;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    margin-right: auto;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.navbar__logo::before {
+    content: '';
+    display: inline-block;
+    width: 28px;
+    height: 28px;
+    background: #fff;
+    border-radius: 6px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23f56b2a'%3E%3Cpath d='M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z'/%3E%3C/svg%3E");
+    background-size: 18px;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* ── Liens ── */
+.navbar__links {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.navbar__links a {
+    color: #fff;
+    font-size: .9rem;
+    font-weight: 500;
+    padding: 6px 12px;
+    border-radius: 6px;
+    opacity: .9;
+    transition: background .2s, opacity .2s;
+    text-decoration: none;
+}
+
+.navbar__links a:hover {
+    background: rgba(255,255,255,.15);
+    opacity: 1;
+}
+
+.navbar__links a.active {
+    background: rgba(255,255,255,.2);
+    opacity: 1;
+    font-weight: 600;
+}
+
+/* ── Séparateur ── */
+.navbar__separator {
+    width: 1px;
+    height: 24px;
+    background: rgba(255,255,255,.3);
+    margin: 0 8px;
+}
+
+/* ── Boutons auth ── */
+.navbar__btn {
+    background: #fff;
+    color: #f56b2a !important;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: .88rem;
+    opacity: 1 !important;
+    transition: background .2s, transform .15s !important;
+    text-decoration: none !important;
+}
+
+.navbar__btn:hover {
+    background: #fff3ee !important;
+    transform: translateY(-1px);
+    text-decoration: none !important;
+}
+
+.navbar__btn--outline {
+    background: transparent !important;
+    color: #fff !important;
+    border: 1.5px solid rgba(255,255,255,.6);
+    padding: 7px 16px;
+}
+
+.navbar__btn--outline:hover {
+    background: rgba(255,255,255,.15) !important;
+    border-color: #fff;
+    transform: translateY(-1px);
+}
+
+/* ── Déconnexion ── */
+.navbar__logout {
+    font-size: .85rem !important;
+    opacity: .75 !important;
+    padding: 6px 10px !important;
+}
+
+.navbar__logout:hover {
+    opacity: 1 !important;
+    background: rgba(255,255,255,.15) !important;
+}
+
+/* ── Badge messages non lus ── */
+.navbar__badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+    color: #f56b2a;
+    font-size: .65rem;
+    font-weight: 700;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    margin-left: 4px;
+    vertical-align: middle;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 0 20px;
+        height: 58px;
+    }
+
+    .navbar__links a:not(.navbar__btn):not(.navbar__btn--outline) span {
+        display: none;
+    }
+
+    .navbar__separator { display: none; }
+}
